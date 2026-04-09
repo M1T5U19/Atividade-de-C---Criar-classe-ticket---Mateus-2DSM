@@ -1,0 +1,42 @@
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.GeneratedMSBuildEditorConfig.editorconfig
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.AssemblyInfoInputs.cache
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.AssemblyInfo.cs
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.csproj.CoreCompileInputs.cache
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.exe
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.deps.json
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.runtimeconfig.json
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.dll
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.pdb
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.dll
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\refint\VendaIngressosCinema.dll
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.pdb
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.genruntimeconfig.cache
+E:\DS\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\ref\VendaIngressosCinema.dll
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.dll
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\refint\VendaIngressosCinema.dll
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.pdb
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.GeneratedMSBuildEditorConfig.editorconfig
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.AssemblyInfoInputs.cache
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.AssemblyInfo.cs
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.csproj.CoreCompileInputs.cache
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.exe
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.deps.json
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.runtimeconfig.json
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.dll
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.pdb
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.genruntimeconfig.cache
+D:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\ref\VendaIngressosCinema.dll
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.dll
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\refint\VendaIngressosCinema.dll
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.pdb
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.exe
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.deps.json
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.runtimeconfig.json
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.dll
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\bin\Debug\net8.0\VendaIngressosCinema.pdb
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.GeneratedMSBuildEditorConfig.editorconfig
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.AssemblyInfoInputs.cache
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.AssemblyInfo.cs
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.csproj.CoreCompileInputs.cache
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\VendaIngressosCinema.genruntimeconfig.cache
+E:\1.Matérias Tecnicas\1.Desenvolvimento de Sistemas\VendaIngressosCinema\VendaIngressosCinema\obj\Debug\net8.0\ref\VendaIngressosCinema.dll
